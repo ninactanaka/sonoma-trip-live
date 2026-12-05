@@ -116,6 +116,7 @@ function dayDetailHtml(day, byId) {
     ${a.bullets && a.bullets.length ? `<ul class="day-bullets">${a.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}
     ${a.bring ? `<p class="meta"><strong>Bring:</strong> ${esc(a.bring)}</p>` : ''}
     ${a.cost ? `<p class="meta"><strong>Cost:</strong> ${esc(a.cost)}</p>` : ''}
+    ${a.link ? `<p class="meta"><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.linkLabel || 'Link')}</a></p>` : ''}
     <div class="badge-row">${badges(a)}</div>
   </div>`).join('');
   const header = `${WEEKDAYS[weekdayOf(day.date)]}, ${fmtDate(day.date)}`;
