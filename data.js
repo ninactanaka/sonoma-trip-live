@@ -109,7 +109,7 @@ const TRIP = {
     { id: "grill-0101", date: "2027-01-01", title: "Grill at home",
       description: "Fire up the backyard grill for a New Year's Day feast.", dogFriendly: true, tentative: false },
     { id: "bowls-0101", date: "2027-01-01", title: "Bowl games: Peach, Cotton & Rose",
-      description: "A full day of college football — the Peach Bowl, Cotton Bowl, and Rose Bowl.", dogFriendly: true, tentative: false },
+      description: "A full day of college football — the Peach Bowl, Cotton Bowl, and Rose Bowl. #1 UGA plays in the Peach Bowl at 1pm (vs. #8 BYU or #9 Indiana).", dogFriendly: true, tentative: false },
     { id: "departures-0102", date: "2027-01-02", title: "Departures",
       description: "Dana, Joanne, and Nina depart from SFO (departure times ranging from 6:30-10pm); Tats, Lucas, and Kai depart by car; the Medinas also leave today (time TBD).",
       dogFriendly: "unknown", tentative: false }
